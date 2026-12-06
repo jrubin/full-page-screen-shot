@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <h1>Full Page Screen Shot</h1>
+  <label>Format
+    <select id="format">
+      <option value="png">PNG image</option>
+      <option value="pdf-image">PDF (screenshot of page)</option>
+      <option value="pdf-text">PDF (selectable text, print layout)</option>
+    </select>
+  </label>
+  <div id="printOpts" hidden>
+    <label>Paper
+      <select id="paper"><option value="letter">Letter</option><option value="a4">A4</option><option value="legal">Legal</option><option value="a3">A3</option></select>
+    </label>
+    <label class="check"><input id="landscape" type="checkbox"> Landscape</label>
+    <label class="check"><input id="background" type="checkbox"> Include backgrounds</label>
+  </div>
+  <button id="go">Capture and save</button>
+  <p id="status" role="status"></p>
+  <p class="hint">Shortcut: Alt+Shift+P (change at chrome://extensions/shortcuts)</p>
+  <script src="popup.js"></script>
+</body></html>
